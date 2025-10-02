@@ -1,0 +1,3 @@
+selenium==4.24.0  #Librería principal para automatización web
+pytest==8.3.2     #Framework de testing
+webdriver-manager==4.0.2   #Descarga automática de ChromeDriver
